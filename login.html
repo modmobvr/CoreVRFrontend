@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CoreVR - Sign In</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .theme-toggle-auth {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: none;
+            border: none;
+            font-size: 24px;
+            cursor: pointer;
+            padding: 8px;
+            border-radius: 50%;
+            transition: background-color 0.2s;
+        }
+        .theme-toggle-auth:hover {
+            background-color: var(--hover-color);
+        }
+    </style>
+</head>
+<body class="auth-body">
+    <button class="theme-toggle-auth" id="themeToggle">🌙</button>
+    <div class="auth-container">
+        <div class="auth-box">
+            <div class="logo-auth">
+                <span class="logo-text">CoreVR</span>
+            </div>
+            <h1>Sign In</h1>
+            <p class="auth-subtitle">to continue to CoreVR</p>
+            
+            <form id="loginForm" class="auth-form">
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="Email or phone" required>
+                </div>
+                <div class="form-group">
+                    <input type="password" id="password" placeholder="Password" required>
+                </div>
+                <div class="form-options">
+                    <label><input type="checkbox"> Remember me</label>
+                </div>
+                <button type="submit" class="btn-primary btn-full">Next</button>
+            </form>
+
+            <div class="auth-footer">
+                <p>Don't have an account? <a href="signup.html">Create one</a></p>
+                <p><a href="index.html">Back to CoreVR</a></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
